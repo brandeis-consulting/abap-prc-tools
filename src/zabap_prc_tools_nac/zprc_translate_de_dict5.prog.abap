@@ -82,6 +82,8 @@
     add( en = `Run &1 of application &2: &3 objects selected`
          de = `Run &1 der Anwendung &2: &3 Objekte selektiert` ).
     add( en = `Run &1 finished` de = `Run &1 beendet` ).
+    add( en = `Run &1 does not belong to application &2`
+         de = `Lauf &1 gehört nicht zur Anwendung &2` ).
     add( en = `No authorization to start runs of application &1`
          de = `Keine Berechtigung, Runs der Anwendung &1 zu starten` ).
     " helper reports of the tools repository (19.11.)
