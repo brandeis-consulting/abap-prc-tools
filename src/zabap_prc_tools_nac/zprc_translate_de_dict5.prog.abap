@@ -198,6 +198,8 @@
     " message ZPRC_PROCESS_MESSAGE 029 and test classes
     add( en = `Changes of this step were rolled back`
          de = `Änderungen dieses Schritts wurden zurückgerollt` ).
+    add( en = `Run &1 does not exist or no authorization to add objects to it`
+         de = `Lauf &1 existiert nicht oder keine Berechtigung, Objekte hinzuzufügen` ).
     add( en = `Ending with an error needs the states START and FINISHED only (&1)`
          de = `Ende mit Fehler nur für Prozesse mit START und FINISHED (&1)` ).
     add( en = `PRC Test: Objects that end with an error`
