@@ -194,6 +194,8 @@
     add( en = `ABAP-PRC: Run BO - lists filtered at runtime (from 2025)`
          de = `ABAP-PRC: Lauf-BO - Listen zur Laufzeit gefiltert (ab 2025)` ).
     " message ZPRC_PROCESS_MESSAGE 029 and test classes
+    add( en = `Changes of this step were rolled back`
+         de = `Änderungen dieses Schritts wurden zurückgerollt` ).
     add( en = `Ending with an error needs the states START and FINISHED only (&1)`
          de = `Ende mit Fehler nur für Prozesse mit START und FINISHED (&1)` ).
     add( en = `PRC Test: Objects that end with an error`
@@ -218,8 +220,8 @@
          de = `Vertrag &1: keine Positionen zu fakturieren` ).
     add( en = `Contract &1: item &2 is billed already`
          de = `Vertrag &1: Position &2 ist bereits fakturiert` ).
-    add( en = `Item &1 billed: &2 &3`
-         de = `Position &1 fakturiert: &2 &3` ).
+    add( en = `Item &1 calculated: &2 &3`
+         de = `Position &1 berechnet: &2 &3` ).
     add( en = `Contract &1 not billed: total &2 above approval limit &3 &4`
          de = `Vertrag &1 nicht fakturiert: Summe &2 über Freigabegrenze &3 &4` ).
     add( en = `Contract &1 billed: &2 &3`
