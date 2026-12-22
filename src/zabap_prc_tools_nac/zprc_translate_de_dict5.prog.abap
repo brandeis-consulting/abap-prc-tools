@@ -202,8 +202,8 @@
          de = `Lauf &1 existiert nicht oder keine Berechtigung, Objekte hinzuzufügen` ).
     add( en = `Process class &1 belongs to process '&2', not to process '&3'`
          de = `Prozessklasse &1 gehört zu Prozess '&2', nicht zu Prozess '&3'` ).
-    add( en = `Process class &1 needs a public constant CO_PROCESS_NAME`
-         de = `Prozessklasse &1 benötigt eine öffentliche Konstante CO_PROCESS_NAME` ).
+    add( en = `Process class &1 returns no process name: implement GET_PROCESS_NAME`
+         de = `Prozessklasse &1 liefert keinen Prozessnamen: GET_PROCESS_NAME ergänzen` ).
     add( en = `Field &1 is set by ABAP-PRC and cannot be changed directly`
          de = `Feld &1 wird von ABAP-PRC gesetzt und ist nicht direkt änderbar` ).
     add( en = `Ending with an error needs the states START and FINISHED only (&1)`
