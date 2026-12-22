@@ -91,10 +91,10 @@
          de = `Nichts selektiert, nichts zu tun` ).
     add( en = `Operator &1 of select option &2 is not supported`
          de = `Operator &1 der Selektionsoption &2 wird nicht unterstützt` ).
-    add( en = `Last change before &1 (&2 days): &3 objects and &4 runs deleted`
-         de = `Letzte Änderung vor &1 (&2 Tage): &3 Objekte und &4 Läufe gelöscht` ).
-    add( en = `Simulation, last change before &1 (&2 days): &3 objects, &4 runs`
-         de = `Simulation, letzte Änderung vor &1 (&2 Tage): &3 Objekte, &4 Läufe` ).
+    add( en = `Deleted, last change before &1 (&2 days): objects &3, runs &4`
+         de = `Gelöscht, letzte Änderung vor &1 (&2 Tage): Objekte &3, Läufe &4` ).
+    add( en = `Simulation, last change before &1 (&2 days): objects &3, runs &4`
+         de = `Simulation, letzte Änderung vor &1 (&2 Tage): Objekte &3, Läufe &4` ).
     add( en = `Process class &1 is not released for ABAP Cloud: release it with C1`
          de = `Prozessklasse &1 ist nicht für ABAP Cloud freigegeben: mit C1 freigeben` ).
     " helper reports of the tools repository (19.11.)
