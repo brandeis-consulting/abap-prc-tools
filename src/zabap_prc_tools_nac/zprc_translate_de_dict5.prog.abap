@@ -13,6 +13,8 @@
 *& Iteration 15 (28.11.2026): release 0.2.0 - completed English texts
 *& (field labels, test data elements, selection texts, job texts,
 *& authorization objects)
+*& Iteration 16 (22.12.2026): release 1.0.0 - packages of the Run BO,
+*& end with an error, demo Billing Run
 *&---------------------------------------------------------------------*
     " messages ZPRC_PROCESS_MESSAGE 026-028 (73 characters at most)
     add( en = `Process class &1 does not allow simulation; nothing was processed`
@@ -186,3 +188,41 @@
          de = `ABAP-PRC Demo: BAPI & RAP 2 - BAPI als Persistenz` ).
     add( en = `ABAP-PRC Demo: BAPI & RAP 3 - Post-processing in same LUW`
          de = `ABAP-PRC Demo: BAPI & RAP 3 - Folgebeleg in derselben LUW` ).
+    " packages of the view ZR_PRC_RunTP (60 characters at most)
+    add( en = `ABAP-PRC: Run BO - lists filtered in the view (2023)`
+         de = `ABAP-PRC: Lauf-BO - Listen im View gefiltert (2023)` ).
+    add( en = `ABAP-PRC: Run BO - lists filtered at runtime (from 2025)`
+         de = `ABAP-PRC: Lauf-BO - Listen zur Laufzeit gefiltert (ab 2025)` ).
+    " message ZPRC_PROCESS_MESSAGE 029 and test classes
+    add( en = `Ending with an error needs the states START and FINISHED only (&1)`
+         de = `Ende mit Fehler nur für Prozesse mit START und FINISHED (&1)` ).
+    add( en = `PRC Test: Objects that end with an error`
+         de = `PRC Test: Objekte, die mit Fehler enden` ).
+    add( en = `PRC Test: Process that may end with an error`
+         de = `PRC Test: Prozess, der mit Fehler enden darf` ).
+    " demo Billing Run: package, job catalog entry and template, classes, table
+    add( en = `ABAP-PRC Demo scenario: Billing run with errors`
+         de = `ABAP-PRC Demo-Szenario: Fakturalauf mit Fehlern` ).
+    add( en = `ABAP-PRC Demo: Billing Run`
+         de = `ABAP-PRC Demo: Fakturalauf` ).
+    add( en = `ABAP-PRC Demo: Billing run`
+         de = `ABAP-PRC Demo: Fakturalauf` ).
+    add( en = `ABAP-PRC Demo: Job for the billing run`
+         de = `ABAP-PRC Demo: Job für den Fakturalauf` ).
+    add( en = `ABAP-PRC Demo: Process for the billing run`
+         de = `ABAP-PRC Demo: Prozess für den Fakturalauf` ).
+    add( en = `ABAP-PRC Demo: Billed contract items`
+         de = `ABAP-PRC Demo: Fakturierte Vertragspositionen` ).
+    " messages ZPRC_DEMO_BILLING (73 characters at most)
+    add( en = `Contract &1: no items to bill`
+         de = `Vertrag &1: keine Positionen zu fakturieren` ).
+    add( en = `Contract &1: item &2 is billed already`
+         de = `Vertrag &1: Position &2 ist bereits fakturiert` ).
+    add( en = `Item &1 billed: &2 &3`
+         de = `Position &1 fakturiert: &2 &3` ).
+    add( en = `Contract &1 not billed: total &2 above approval limit &3 &4`
+         de = `Vertrag &1 nicht fakturiert: Summe &2 über Freigabegrenze &3 &4` ).
+    add( en = `Contract &1 billed: &2 &3`
+         de = `Vertrag &1 fakturiert: &2 &3` ).
+    add( en = `Contract &1 not billed: check its error status first`
+         de = `Vertrag &1 nicht fakturiert: zuerst Fehlerstatus prüfen` ).
