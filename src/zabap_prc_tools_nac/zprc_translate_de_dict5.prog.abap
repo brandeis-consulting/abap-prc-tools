@@ -70,7 +70,7 @@
     add( en = `ABAP-PRC Test: Run job in Standard ABAP` de = `ABAP-PRC Test: Run-Job in Standard ABAP` ).
     add( en = `ABAP-PRC Test: Run Job in Standard ABAP` de = `ABAP-PRC Test: Run-Job in Standard ABAP` ).
     " tools repository (19.11.)
-    add( en = `ABAP-PRC: Internal tools (private repository)` de = `ABAP-PRC: Interne Werkzeuge (privates Repository)` ).
+    add( en = `ABAP-PRC: Tools` de = `ABAP-PRC: Werkzeuge` ).
     add( en = `ABAP-PRC Tools: Translation EN -> DE (Standard ABAP)`
          de = `ABAP-PRC Tools: Übersetzung EN -> DE (Standard ABAP)` ).
     add( en = `ABAP-PRC: Results of translation report` de = `ABAP-PRC: Ergebnisse des Übersetzungsreports` ).
@@ -163,7 +163,7 @@
     add( en = `Process Recovery Center` de = `Process Recovery Center` ).
 
     " release 0.2.0 (28.11.): field labels of the message severity (10/20/55 characters at most)
-    add( en = `Severity` de = `Schweregrad` de_short = `Schweregr.` ).
+    add( en = `Severity` de = `Schwere` ).
     add( en = `Severity Code` de = `Schweregrad-Code` ).
     add( en = `Sev. Code` de = `Schw.-Code` ).
     " data elements of the manual test T3 (test repository)
