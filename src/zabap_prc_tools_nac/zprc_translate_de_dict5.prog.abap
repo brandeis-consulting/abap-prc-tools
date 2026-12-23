@@ -95,6 +95,8 @@
          de = `Gelöscht, letzte Änderung vor &1 (&2 Tage): Objekte &3, Läufe &4` ).
     add( en = `Simulation, last change before &1 (&2 days): objects &3, runs &4`
          de = `Simulation, letzte Änderung vor &1 (&2 Tage): Objekte &3, Läufe &4` ).
+    add( en = `Nothing deleted: the retention period must be at least 1 day, not &1`
+         de = `Nichts gelöscht: Aufbewahrungsdauer muss mindestens 1 Tag sein, nicht &1` ).
     add( en = `Process class &1 is not released for ABAP Cloud: release it with C1`
          de = `Prozessklasse &1 ist nicht für ABAP Cloud freigegeben: mit C1 freigeben` ).
     " helper reports of the tools repository (19.11.)
