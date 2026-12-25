@@ -79,13 +79,13 @@
     add( en = `ABAP-PRC Tools: Delete all test and demo data` de = `ABAP-PRC Tools: Alle Test- und Demodaten löschen` ).
 
     " job log and authorization of the run job (19.11.): messages ZPRC_RUN 012-014 (73 characters at most)
-    add( en = `Run &1 of application &2: &3 objects selected`
-         de = `Run &1 der Anwendung &2: &3 Objekte selektiert` ).
+    add( en = `Run &1 (run name &2): &3 objects selected`
+         de = `Lauf &1 (Laufname &2): &3 Objekte selektiert` ).
     add( en = `Run &1 finished` de = `Run &1 beendet` ).
-    add( en = `Run &1 does not belong to application &2`
-         de = `Lauf &1 gehört nicht zur Anwendung &2` ).
-    add( en = `No authorization to start runs of application &1`
-         de = `Keine Berechtigung, Runs der Anwendung &1 zu starten` ).
+    add( en = `Run &1 does not have the run name &2`
+         de = `Lauf &1 hat nicht den Laufnamen &2` ).
+    add( en = `No authorization to start runs with the run name &1`
+         de = `Keine Berechtigung, Läufe mit dem Laufnamen &1 zu starten` ).
     " selection of a run and result of the clean-up job (73 characters at most)
     add( en = `Nothing selected, nothing to do`
          de = `Nichts selektiert, nichts zu tun` ).
@@ -193,7 +193,7 @@
          de = `ABAP-PRC Demo: BAPIs in Jobs - mit ABAP-PRC` ).
     " authorization objects
     add( en = `ABAP-PRC: Process` de = `ABAP-PRC: Prozess` ).
-    add( en = `ABAP-PRC: Run Application` de = `ABAP-PRC: Run-Anwendung` ).
+    add( en = `ABAP-PRC: Run Name` de = `ABAP-PRC: Laufname` ).
     " demo packages in Standard ABAP with the prefix ABAP-PRC Demo (60 characters at most)
     add( en = `ABAP-PRC Demo: BAPI & Jobs - BAPIs, tables, messages`
          de = `ABAP-PRC Demo: BAPI & Jobs - BAPIs, Tabellen, Meldungen` ).

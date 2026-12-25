@@ -63,12 +63,12 @@
     add( en = `Processed Message` de = `Verarbeitete Nachricht` ).
     add( en = `Run` de = `Lauf` ).
     add( en = `Runs` de = `Läufe` ).
-    add( en = `Application Name Value Help` de = `Wertehilfe Anwendungsname` ).
+    add( en = `Run Name Value Help` de = `Wertehilfe Laufname` ).
     add( en = `Header Messages of All Steps` de = `Kopfnachrichten aller Schritte` ).
     add( en = `Header Messages Grouped` de = `Kopfnachrichten gruppiert` ).
     add( en = `Header Message of the Latest Step` de = `Kopfnachricht des letzten Schritts` ).
     add( en = `Process Object Aggregates` de = `Aggregate der verarbeiteten Objekte` ).
-    add( en = `Available application Names` de = `Verfügbare Anwendungsnamen` ).
+    add( en = `Available Process Names` de = `Verfügbare Prozessnamen` ).
     add( en = `Available States` de = `Verfügbare Zustände` ).
     add( en = `Users of processed objects` de = `Benutzer verarbeiteter Objekte` ).
     add( en = `Parameter for run` de = `Parameter für den Lauf` ).

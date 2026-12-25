@@ -5,7 +5,7 @@
 *&---------------------------------------------------------------------*
     add( en = `Processing object &1 failed. Stopped working on queue &2.` de = `Verarbeitung von Objekt &1 fehlgeschlagen. Queue &2 wurde gestoppt.` ).
     add( en = `Transition failed without error message` de = `Übergang ohne Fehlermeldung fehlgeschlagen` ).
-    add( en = `No authorization to create runs for application '&1'` de = `Keine Berechtigung zum Anlegen von Läufen für Anwendung '&1'` ).
+    add( en = `No authorization to create runs with the run name '&1'` de = `Keine Berechtigung zum Anlegen von Läufen mit dem Laufnamen '&1'` ).
     add( en = `No authorization to create processed objects for process '&1'` de = `Keine Berechtigung zum Anlegen verarbeiteter Objekte für Prozess '&1'` ).
     add( en = `Process class &1 cannot be instantiated` de = `Prozessklasse &1 kann nicht instanziiert werden` ).
     add( en = `Transition from &1 to &2 is not defined in process class &3` de = `Übergang von &1 nach &2 ist in Prozessklasse &3 nicht definiert` ).
@@ -45,7 +45,7 @@
     add( en = `Run &1 aborted, see the application log for details` de = `Lauf &1 abgebrochen, Details siehe Anwendungsprotokoll` ).
     add( en = `Job template &1 could not be scheduled: &2&3&4` de = `Jobvorlage &1 konnte nicht eingeplant werden: &2&3&4` ).
     add( en = `Job template &1 does not exist or you are not authorized to schedule it` de = `Jobvorlage &1 existiert nicht oder Sie dürfen sie nicht einplanen` ).
-    add( en = `The run could not be created for application &1` de = `Der Lauf für Anwendung &1 konnte nicht angelegt werden` ).
+    add( en = `The run could not be created (run name &1)` de = `Der Lauf konnte nicht angelegt werden (Laufname &1)` ).
     add( en = `&1 &2` de = `&1 &2` ).
     add( en = `Process Message` de = `Prozessnachrichten` ).
     add( en = `Message Handler Messages` de = `Nachrichten des Message-Handlers` ).
@@ -61,10 +61,8 @@
     add( en = `Process Impl.` de = `Prozessimpl.` ).
     add( en = `Process` de = `Prozess` ).
     add( en = `State` de = `Zustand` ).
-    add( en = `Names of applications applying the RUN pattern` de = `Namen der Anwendungen mit RUN-Muster` ).
-    add( en = `Name of applications applying the RUN pattern` de = `Name der Anwendungen mit RUN-Muster` ).
-    add( en = `Application Name` de = `Anwendungsname` ).
-    add( en = `App Name` de = `App-Name` ).
+    add( en = `Name of a run` de = `Name eines Laufs` ).
+    add( en = `Run Name` de = `Laufname` ).
     add( en = `Execution Status of the Run` de = `Ausführungsstatus des Laufs` ).
     add( en = `Execution Status of the run` de = `Ausführungsstatus des Laufs` ).
     add( en = `Execution Status` de = `Ausführungsstatus` ).
@@ -168,7 +166,7 @@
     add( en = `Run Parameter - App` de = `Laufparameter - App` ).
     add( en = `Run interface and BO view` de = `Lauf - Interface- und BO-View` ).
     add( en = `Run Parameter interface and BO layer` de = `Laufparameter - Interface- und BO-Schicht` ).
-    add( en = `Value Help for available application Names` de = `Wertehilfe für verfügbare Anwendungsnamen` ).
+    add( en = `Value Help for Available Process Names` de = `Wertehilfe für verfügbare Prozessnamen` ).
     add( en = `Users of processed objects per process` de = `Benutzer verarbeiteter Objekte pro Prozess` ).
     add( en = `Value help for users of processed objects` de = `Wertehilfe für Benutzer verarbeiteter Objekte` ).
     add( en = `Processed Step - Basic` de = `Verarbeiteter Schritt - Basis` ).
