@@ -299,3 +299,11 @@
          de = `Equipment einbauen` ).
     add( en = `Link Serial Number`
          de = `Seriennummer verknüpfen` ).
+    add( en = `Serial No.`
+         de = `Serialnr.` ).
+    add( en = `UI annotations Processed Object for own apps`
+         de = `UI-Annotationen Verarbeitete Objekte für eigene Apps` ).
+    add( en = `Equipment Number`
+         de = `Equipmentnummer` ).
+    add( en = `Serial Number`
+         de = `Serialnummer` ).
