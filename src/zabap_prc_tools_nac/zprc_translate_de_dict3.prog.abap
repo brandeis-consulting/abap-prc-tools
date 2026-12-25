@@ -90,7 +90,7 @@
     add( en = `BAPI & RAP: Initialize demo data (F9)` de = `BAPI & RAP: Demodaten initialisieren (F9)` ).
     add( en = `BAPI & RAP: Reset of the Standard ABAP scenarios (C1)` de = `BAPI & RAP: Zurücksetzen der Standard-ABAP-Szenarien (C1)` ).
     add( en = `BAPI & RAP 4: PRC process (BAPI A, then BAPI B)` de = `BAPI & RAP 4: PRC-Prozess (BAPI A, dann BAPI B)` ).
-    add( en = `BAPI & RAP 4: Process state (virtual element)` de = `BAPI & RAP 4: Prozessstatus (virtuelles Element)` ).
+    add( en = `BAPI & RAP 4: Process state (virtual element)` de = `BAPI & RAP 4: Prozesszustand (virtuelles Element)` ).
     add( en = `ABAP-PRC Demo: Initialize common master data` de = `ABAP-PRC Demo: Gemeinsame Stammdaten initialisieren` ).
     add( en = `Consumer of the equipment_created event` de = `Konsument des Events equipment_created` ).
     add( en = `Discount (in %)` de = `Rabatt (in %)` ).
@@ -145,7 +145,7 @@
     add( en = `Resume Process` de = `Prozess fortsetzen` ).
     add( en = `Processing (ABAP-PRC)` de = `Verarbeitung (ABAP-PRC)` ).
     add( en = `Latest Message (PRC)` de = `Letzte Meldung (PRC)` ).
-    add( en = `Process State (PRC)` de = `Prozessstatus (PRC)` ).
+    add( en = `Process State (PRC)` de = `Prozesszustand (PRC)` ).
     add( en = `Amount` de = `Betrag` ).
     add( en = `Currency` de = `Währung` ).
     add( en = `Last Changed At` de = `Zuletzt geändert am` ).
