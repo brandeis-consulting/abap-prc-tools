@@ -66,7 +66,7 @@
     add( en = `PRC Test: Error notification job` de = `PRC Test: Job für Fehlerbenachrichtigungen` ).
     add( en = `PRC Test: Jobs and handler base class` de = `PRC Test: Jobs und Basisklasse der Handler` ).
     add( en = `PRC Test: Scheduling of application jobs` de = `PRC Test: Einplanung von Anwendungsjobs` ).
-    add( en = `PRC Test: Unit tests message app` de = `PRC Test: Unit-Tests Meldungs-App` ).
+    add( en = `PRC Test: Unit tests message app` de = `PRC Test: Unit-Tests Nachrichten-App` ).
     add( en = `PRC Test: Unit tests message handler API` de = `PRC Test: Unit-Tests API des Message Handlers` ).
     add( en = `PRC Test: Process calling the message handler API` de = `PRC Test: Prozess, der die Message-Handler-API ruft` ).
     add( en = `PRC Test: Message mapper and EML results` de = `PRC Test: Message Mapper und EML-Ergebnisse` ).
@@ -78,7 +78,7 @@
     add( en = `PRC Test: Unit tests processing API` de = `PRC Test: Unit-Tests Processing API` ).
     add( en = `PRC Test: Unit tests events of processing` de = `PRC Test: Unit-Tests Events der Verarbeitung` ).
     add( en = `PRC Test: Fixture for processing tests` de = `PRC Test: Fixture für Verarbeitungstests` ).
-    add( en = `PRC Test: Unit tests header message of a step` de = `PRC Test: Unit-Tests Kopfmeldung eines Schritts` ).
+    add( en = `PRC Test: Unit tests header message of a step` de = `PRC Test: Unit-Tests Kopfnachricht eines Schritts` ).
     add( en = `PRC Test: Process loader` de = `PRC Test: Prozess-Lader` ).
     add( en = `PRC Test: Unit tests locked processed objects` de = `PRC Test: Unit-Tests gesperrte verarbeitete Objekte` ).
     add( en = `PRC Test: Unit tests application log of processing` de = `PRC Test: Unit-Tests Anwendungsprotokoll der Verarbeitung` ).
@@ -136,11 +136,11 @@
     add( en = `Scenario &1 for &2 processed successfully` de = `Szenario &1 für &2 erfolgreich verarbeitet` ).
     add( en = `Test instance &1 processed` de = `Testinstanz &1 verarbeitet` ).
     add( en = `Test instance &1 could not be processed` de = `Testinstanz &1 konnte nicht verarbeitet werden` ).
-    add( en = `Message &1` de = `Meldung &1` ).
+    add( en = `Message &1` de = `Nachricht &1` ).
     add( en = `Transition from &1 successful` de = `Übergang von &1 erfolgreich` ).
     add( en = `Transition from &1 failed` de = `Übergang von &1 fehlgeschlagen` ).
-    add( en = `Declared failure header &1` de = `Deklarierte Fehler-Kopfmeldung &1` ).
-    add( en = `Message &1 &2 &3 &4` de = `Meldung &1 &2 &3 &4` ).
+    add( en = `Declared failure header &1` de = `Deklarierte Fehler-Kopfnachricht &1` ).
+    add( en = `Message &1 &2 &3 &4` de = `Nachricht &1 &2 &3 &4` ).
     add( en = `Forced error in &1` de = `Erzwungener Fehler in &1` ).
     add( en = `NO_ERROR: Warning from action noError` de = `NO_ERROR: Warnung aus Aktion noError` ).
     add( en = `NO_ERROR: Information from action noError` de = `NO_ERROR: Information aus Aktion noError` ).

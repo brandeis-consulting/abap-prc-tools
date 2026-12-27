@@ -109,7 +109,7 @@
     add( en = `ABAP-PRC: Link to the processed object (calc. exit)`
          de = `ABAP-PRC: Link zum verarbeiteten Objekt (Berechnungs-Exit)` ).
     add( en = `ABAP-PRC: Message text in the logon language (calc. exit)`
-         de = `ABAP-PRC: Meldungstext in Anmeldesprache (Berechnungs-Exit)` ).
+         de = `ABAP-PRC: Nachrichtentext in Anmeldesprache (Berechnungs-Exit)` ).
     add( en = `ABAP-PRC: Fiori apps (BSP) - ABAP Cloud` de = `ABAP-PRC: Fiori-Apps (BSP) - ABAP Cloud` ).
     add( en = `ABAP-PRC Demo: Fiori apps (BSP) - ABAP Cloud` de = `ABAP-PRC Demo: Fiori-Apps (BSP) - ABAP Cloud` ).
     add( en = `ABAP-PRC: Content installed manually (not in a repository)`
@@ -196,9 +196,9 @@
     add( en = `ABAP-PRC: Run Name` de = `ABAP-PRC: Laufname` ).
     " demo packages in Standard ABAP with the prefix ABAP-PRC Demo (60 characters at most)
     add( en = `ABAP-PRC Demo: BAPI & Jobs - BAPIs, tables, messages`
-         de = `ABAP-PRC Demo: BAPI & Jobs - BAPIs, Tabellen, Meldungen` ).
+         de = `ABAP-PRC Demo: BAPI & Jobs - BAPIs, Tabellen, Nachrichten` ).
     add( en = `ABAP-PRC Demo: BAPI & RAP - BAPIs, tables, messages`
-         de = `ABAP-PRC Demo: BAPI & RAP - BAPIs, Tabellen, Meldungen` ).
+         de = `ABAP-PRC Demo: BAPI & RAP - BAPIs, Tabellen, Nachrichten` ).
     add( en = `ABAP-PRC Demo: BAPI & RAP 2 - BAPI as persistence`
          de = `ABAP-PRC Demo: BAPI & RAP 2 - BAPI als Persistenz` ).
     add( en = `ABAP-PRC Demo: BAPI & RAP 3 - Post-processing in same LUW`
@@ -257,8 +257,8 @@
          de = `Text Endzustand` ).
     add( en = `Start State Text`
          de = `Text Startzustand` ).
-    add( en = `State Text`
-         de = `Zustandstext` ).
+    add( en = `Process State Text`
+         de = `Text Prozesszustand` ).
     add( en = `Error Notification`
          de = `Fehlerbenachrichtigung` ).
     add( en = `Mail Prepared`

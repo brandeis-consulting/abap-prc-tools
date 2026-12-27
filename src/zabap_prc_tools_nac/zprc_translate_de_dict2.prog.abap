@@ -134,9 +134,9 @@
     add( en = `Send notifications for errors occurred during processing` de = `Benachrichtigungen für Fehler bei der Verarbeitung senden` ).
 
     " --- iteration 7 (11.11.2026): processing API, testability, step header
-    add( en = `Step failed without error message` de = `Schritt ohne Fehlermeldung fehlgeschlagen` ).
+    add( en = `Step failed without error message` de = `Schritt ohne Fehlernachricht fehlgeschlagen` ).
     add( en = `Step processed successfully` de = `Schritt erfolgreich verarbeitet` ).
-    add( en = `Program error: success message &1 &2 has type &3 (allowed: S, I, W)` de = `Programmfehler: Erfolgsmeldung &1 &2 hat Typ &3 (erlaubt: S, I, W)` ).
+    add( en = `Program error: success message &1 &2 has type &3 (allowed: S, I, W)` de = `Programmfehler: Erfolgsnachricht &1 &2 hat Typ &3 (erlaubt: S, I, W)` ).
     add( en = `Schedules processing via bgPF` de = `Plant die Verarbeitung per bgPF ein` ).
     add( en = `Test injection of the bgPF scheduler` de = `Testinjektion des bgPF-Schedulers` ).
     add( en = `ABAP-PRC: Step header` de = `ABAP-PRC: Kopfnachricht des Schritts` ).

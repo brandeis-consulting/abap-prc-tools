@@ -4,7 +4,7 @@
 *& Key = exact English source text, value = German translation.
 *&---------------------------------------------------------------------*
     add( en = `Processing object &1 failed. Stopped working on queue &2.` de = `Verarbeitung von Objekt &1 fehlgeschlagen. Queue &2 wurde gestoppt.` ).
-    add( en = `Transition failed without error message` de = `Übergang ohne Fehlermeldung fehlgeschlagen` ).
+    add( en = `Transition failed without error message` de = `Übergang ohne Fehlernachricht fehlgeschlagen` ).
     add( en = `No authorization to create runs with the run name '&1'` de = `Keine Berechtigung zum Anlegen von Läufen mit dem Laufnamen '&1'` ).
     add( en = `No authorization to create processed objects for process '&1'` de = `Keine Berechtigung zum Anlegen verarbeiteter Objekte für Prozess '&1'` ).
     add( en = `Process class &1 cannot be instantiated` de = `Prozessklasse &1 kann nicht instanziiert werden` ).
@@ -61,13 +61,14 @@
     add( en = `Process Impl.` de = `Prozessimpl.` ).
     add( en = `Process` de = `Prozess` ).
     add( en = `State` de = `Zustand` ).
+    add( en = `Process State` de = `Prozesszustand` ).
     add( en = `Name of a run` de = `Name eines Laufs` ).
     add( en = `Run Name` de = `Laufname` ).
     add( en = `Execution Status of the Run` de = `Ausführungsstatus des Laufs` ).
     add( en = `Execution Status of the run` de = `Ausführungsstatus des Laufs` ).
     add( en = `Execution Status` de = `Ausführungsstatus` ).
     add( en = `Exec. Stat` de = `Ausf.stat.` ).
-    add( en = `Message Severity` de = `Schweregrad` ).
+    add( en = `Message Severity` de = `Schweregrad der Nachricht` ).
     add( en = `Message Severity Code` de = `Schweregrad-Code` ).
     add( en = `Process name` de = `Prozessname` ).
     add( en = `Process Name` de = `Prozessname` ).
@@ -117,16 +118,17 @@
     add( en = `Total Number` de = `Gesamtanzahl` ).
     add( en = `Created At` de = `Angelegt am` ).
     add( en = `Created By` de = `Angelegt von` ).
-    add( en = `Do Not Process Before` de = `Nicht verarbeiten vor` ).
+    add( en = `Process From` de = `Verarbeiten ab` ).
     add( en = `Processed Object UUID` de = `UUID des verarbeiteten Objekts` ).
     add( en = `Factory Class Name` de = `Name der Factory-Klasse` ).
-    add( en = `Mail Address for error reporting` de = `Mail-Adresse für Fehlermeldungen` ).
+    add( en = `Mail Address for error reporting` de = `Mail-Adresse für Fehlernachrichten` ).
     add( en = `Queue ID` de = `Queue-ID` ).
     add( en = `Queue Position` de = `Queue-Position` ).
     add( en = `Retry Count` de = `Anzahl Wiederholungen` ).
     add( en = `Next Retry` de = `Nächste Wiederholung` ).
     add( en = `Processed Step` de = `Verarbeiteter Schritt` ).
     add( en = `Processed Steps` de = `Verarbeitete Schritte` ).
+    add( en = `Steps` de = `Schritte` ).
     add( en = `Description` de = `Beschreibung` ).
     add( en = `Title` de = `Titel` ).
     add( en = `Step Total` de = `Schritte gesamt` ).

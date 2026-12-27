@@ -4,55 +4,55 @@
 *& demos "BAPIs in RAP" and "BAPIs in application jobs"
 *&---------------------------------------------------------------------*
     add( en = `Runtime error &1: &2&3&4` de = `Laufzeitfehler &1: &2&3&4` ).
-    add( en = `ABAP-PRC: Abort and short dump texts in messages` de = `ABAP-PRC: Abbruch- und Kurzdumptexte in Meldungen` ).
-    add( en = `Check before save: Error message` de = `Prüfung vor dem Sichern: Fehlermeldung` ).
+    add( en = `ABAP-PRC: Abort and short dump texts in messages` de = `ABAP-PRC: Abbruch- und Kurzdumptexte in Nachrichten` ).
+    add( en = `Check before save: Error message` de = `Prüfung vor dem Sichern: Fehlernachricht` ).
     add( en = `Save: COMMIT WORK` de = `Sichern: COMMIT WORK` ).
-    add( en = `Save: Error message` de = `Sichern: Fehlermeldung` ).
+    add( en = `Save: Error message` de = `Sichern: Fehlernachricht` ).
     add( en = `Save: Lock error` de = `Sichern: Sperrfehler` ).
     add( en = `Save: MESSAGE E` de = `Sichern: MESSAGE E` ).
     add( en = `Save: MESSAGE X` de = `Sichern: MESSAGE X` ).
     add( en = `Update task: MESSAGE A` de = `Verbuchung: MESSAGE A` ).
     add( en = `Update task: MESSAGE X` de = `Verbuchung: MESSAGE X` ).
-    add( en = `BAPI A: Error message` de = `BAPI A: Fehlermeldung` ).
+    add( en = `BAPI A: Error message` de = `BAPI A: Fehlernachricht` ).
     add( en = `BAPI A: Lock error` de = `BAPI A: Sperrfehler` ).
     add( en = `BAPI A: Update task MESSAGE A` de = `BAPI A: Verbuchung MESSAGE A` ).
     add( en = `BAPI A: Update task MESSAGE X` de = `BAPI A: Verbuchung MESSAGE X` ).
-    add( en = `BAPI B: Error message` de = `BAPI B: Fehlermeldung` ).
+    add( en = `BAPI B: Error message` de = `BAPI B: Fehlernachricht` ).
     add( en = `BAPI B: Lock error` de = `BAPI B: Sperrfehler` ).
     add( en = `BAPI B: Update task MESSAGE A` de = `BAPI B: Verbuchung MESSAGE A` ).
     add( en = `BAPI B: Update task MESSAGE X` de = `BAPI B: Verbuchung MESSAGE X` ).
-    add( en = `Demo Message - BAPI A: Description is missing` de = `Demo-Meldung - BAPI A: Beschreibung fehlt` ).
-    add( en = `Demo Message - BAPI B: Document &1 not found on database` de = `Demo-Meldung - BAPI B: Beleg &1 nicht auf der Datenbank gefunden` ).
-    add( en = `Demo Message - BAPI A: No authorization for ZPRC_PROC` de = `Demo-Meldung - BAPI A: Keine Berechtigung für ZPRC_PROC` ).
-    add( en = `Demo Message - BAPI A: Number assignment locked by &1` de = `Demo-Meldung - BAPI A: Nummernvergabe gesperrt durch &1` ).
-    add( en = `Demo Message - PRC: No legacy document found for order &1` de = `Demo-Meldung - PRC: Kein Legacy-Beleg zu Auftrag &1 gefunden` ).
-    add( en = `Demo Message - Job: No legacy document found for order &1` de = `Demo-Meldung - Job: Kein Legacy-Beleg zu Auftrag &1 gefunden` ).
-    add( en = `Demo Message - BAPI A: Document &1 saved successfully` de = `Demo-Meldung - BAPI A: Beleg &1 erfolgreich gesichert` ).
-    add( en = `Demo Message - BAPI A: Document &2 saved successfully` de = `Demo-Meldung - BAPI A: Beleg &2 erfolgreich gesichert` ).
-    add( en = `Demo Message - BAPI B: Follow-up document for &1 saved successfully` de = `Demo-Meldung - BAPI B: Folgebeleg zu &1 erfolgreich gesichert` ).
-    add( en = `Demo Message - BAPI B: Follow-up document for &2 saved successfully` de = `Demo-Meldung - BAPI B: Folgebeleg zu &2 erfolgreich gesichert` ).
-    add( en = `Demo Message - BAPI A: Provoked - Check before save: Error message` de = `Demo-Meldung - BAPI A: Provoziert - Prüfung vor Sichern: Fehlermeldung` ).
-    add( en = `Demo Message - BAPI A: Provoked - Save: Error message` de = `Demo-Meldung - BAPI A: Provoziert - Sichern: Fehlermeldung` ).
-    add( en = `Demo Message - BAPI A: Provoked - Save: MESSAGE E` de = `Demo-Meldung - BAPI A: Provoziert - Sichern: MESSAGE E` ).
-    add( en = `Demo Message - BAPI A: Provoked - Save: MESSAGE X` de = `Demo-Meldung - BAPI A: Provoziert - Sichern: MESSAGE X` ).
-    add( en = `Demo Message - BAPI A: Provoked - Save: Lock error (locked by &1)` de = `Demo-Meldung - BAPI A: Provoziert - Sichern: Sperrfehler (Sperre: &1)` ).
-    add( en = `Demo Message - BAPI A: Provoked - Update task: MESSAGE A` de = `Demo-Meldung - BAPI A: Provoziert - Verbuchung: MESSAGE A` ).
-    add( en = `Demo Message - BAPI A: Provoked - Update task: MESSAGE X` de = `Demo-Meldung - BAPI A: Provoziert - Verbuchung: MESSAGE X` ).
-    add( en = `Demo Message - PRC: &1 started asynchronously - refresh for the result` de = `Demo-Meldung - PRC: &1 asynchron gestartet - Ergebnis per Aktualisieren` ).
-    add( en = `Demo Message - PRC: &1 resumed asynchronously - refresh for the result` de = `Demo-Meldung - PRC: &1 asynchron fortgesetzt - Ergebnis per Aktualisieren` ).
-    add( en = `Demo Message - PRC: Legacy document &1 created` de = `Demo-Meldung - PRC: Legacy-Beleg &1 angelegt` ).
-    add( en = `Demo Message - PRC: Follow-up created for legacy document &1` de = `Demo-Meldung - PRC: Folgebeleg zu Legacy-Beleg &1 angelegt` ).
-    add( en = `Demo Message - Job: &1 orders selected, &2 completed, &3 failed` de = `Demo-Meldung - Job: &1 Aufträge selektiert, &2 fertig, &3 fehlgeschlagen` ).
-    add( en = `Demo Message - Job: &1 demo orders created` de = `Demo-Meldung - Job: &1 Demo-Aufträge angelegt` ).
-    add( en = `Demo Message - BAPI &1: Provoked - Error message` de = `Demo-Meldung - BAPI &1: Provoziert - Fehlermeldung` ).
-    add( en = `Demo Message - BAPI &1: Provoked - MESSAGE E` de = `Demo-Meldung - BAPI &1: Provoziert - MESSAGE E` ).
-    add( en = `Demo Message - BAPI &1: Provoked - MESSAGE X` de = `Demo-Meldung - BAPI &1: Provoziert - MESSAGE X` ).
-    add( en = `Demo Message - BAPI &1: Provoked - Lock error (locked by &2)` de = `Demo-Meldung - BAPI &1: Provoziert - Sperrfehler (Sperre: &2)` ).
-    add( en = `Demo Message - BAPI &1: Provoked - Update task MESSAGE A` de = `Demo-Meldung - BAPI &1: Provoziert - Verbuchung MESSAGE A` ).
-    add( en = `Demo Message - BAPI &1: Provoked - Update task MESSAGE X` de = `Demo-Meldung - BAPI &1: Provoziert - Verbuchung MESSAGE X` ).
-    add( en = `&1: Demo Message - Job: Update task failed` de = `&1: Demo-Meldung - Job: Verbuchung fehlgeschlagen` ).
-    add( en = `&1: Demo Message - Job: Processed completely` de = `&1: Demo-Meldung - Job: Vollständig verarbeitet` ).
-    add( en = `&1: Demo Message - Job: Processing started` de = `&1: Demo-Meldung - Job: Verarbeitung gestartet` ).
+    add( en = `Demo Message - BAPI A: Description is missing` de = `Demo-Nachricht - BAPI A: Beschreibung fehlt` ).
+    add( en = `Demo Message - BAPI B: Document &1 not found on database` de = `Demo-Nachricht - BAPI B: Beleg &1 nicht auf der Datenbank gefunden` ).
+    add( en = `Demo Message - BAPI A: No authorization for ZPRC_PROC` de = `Demo-Nachricht - BAPI A: Keine Berechtigung für ZPRC_PROC` ).
+    add( en = `Demo Message - BAPI A: Number assignment locked by &1` de = `Demo-Nachricht - BAPI A: Nummernvergabe gesperrt durch &1` ).
+    add( en = `Demo Message - PRC: No legacy document found for order &1` de = `Demo-Nachricht - PRC: Kein Legacy-Beleg zu Auftrag &1 gefunden` ).
+    add( en = `Demo Message - Job: No legacy document found for order &1` de = `Demo-Nachricht - Job: Kein Legacy-Beleg zu Auftrag &1 gefunden` ).
+    add( en = `Demo Message - BAPI A: Document &1 saved successfully` de = `Demo-Nachricht - BAPI A: Beleg &1 erfolgreich gesichert` ).
+    add( en = `Demo Message - BAPI A: Document &2 saved successfully` de = `Demo-Nachricht - BAPI A: Beleg &2 erfolgreich gesichert` ).
+    add( en = `Demo Message - BAPI B: Follow-up document for &1 saved successfully` de = `Demo-Nachricht - BAPI B: Folgebeleg zu &1 erfolgreich gesichert` ).
+    add( en = `Demo Message - BAPI B: Follow-up document for &2 saved successfully` de = `Demo-Nachricht - BAPI B: Folgebeleg zu &2 erfolgreich gesichert` ).
+    add( en = `Demo Message - BAPI A: Provoked - Check before save: Error message` de = `Demo-Nachricht - BAPI A: Provoziert - Vor Sichern: Fehlernachricht` ).
+    add( en = `Demo Message - BAPI A: Provoked - Save: Error message` de = `Demo-Nachricht - BAPI A: Provoziert - Sichern: Fehlernachricht` ).
+    add( en = `Demo Message - BAPI A: Provoked - Save: MESSAGE E` de = `Demo-Nachricht - BAPI A: Provoziert - Sichern: MESSAGE E` ).
+    add( en = `Demo Message - BAPI A: Provoked - Save: MESSAGE X` de = `Demo-Nachricht - BAPI A: Provoziert - Sichern: MESSAGE X` ).
+    add( en = `Demo Message - BAPI A: Provoked - Save: Lock error (locked by &1)` de = `Demo-Nachricht - BAPI A: Provoziert - Sichern: Sperrfehler (Sperre: &1)` ).
+    add( en = `Demo Message - BAPI A: Provoked - Update task: MESSAGE A` de = `Demo-Nachricht - BAPI A: Provoziert - Verbuchung: MESSAGE A` ).
+    add( en = `Demo Message - BAPI A: Provoked - Update task: MESSAGE X` de = `Demo-Nachricht - BAPI A: Provoziert - Verbuchung: MESSAGE X` ).
+    add( en = `Demo Message - PRC: &1 started asynchronously - refresh for the result` de = `Demo-Nachricht - PRC: &1 async. gestartet - Ergebnis per Aktualisieren` ).
+    add( en = `Demo Message - PRC: &1 resumed asynchronously - refresh for the result` de = `Demo-Nachricht - PRC: &1 async. fortgesetzt - Ergebnis per Aktualisieren` ).
+    add( en = `Demo Message - PRC: Legacy document &1 created` de = `Demo-Nachricht - PRC: Legacy-Beleg &1 angelegt` ).
+    add( en = `Demo Message - PRC: Follow-up created for legacy document &1` de = `Demo-Nachricht - PRC: Folgebeleg zu Legacy-Beleg &1 angelegt` ).
+    add( en = `Demo Message - Job: &1 orders selected, &2 completed, &3 failed` de = `Demo-Nachricht - Job: &1 Aufträge gewählt, &2 fertig, &3 fehlgeschlagen` ).
+    add( en = `Demo Message - Job: &1 demo orders created` de = `Demo-Nachricht - Job: &1 Demo-Aufträge angelegt` ).
+    add( en = `Demo Message - BAPI &1: Provoked - Error message` de = `Demo-Nachricht - BAPI &1: Provoziert - Fehlernachricht` ).
+    add( en = `Demo Message - BAPI &1: Provoked - MESSAGE E` de = `Demo-Nachricht - BAPI &1: Provoziert - MESSAGE E` ).
+    add( en = `Demo Message - BAPI &1: Provoked - MESSAGE X` de = `Demo-Nachricht - BAPI &1: Provoziert - MESSAGE X` ).
+    add( en = `Demo Message - BAPI &1: Provoked - Lock error (locked by &2)` de = `Demo-Nachricht - BAPI &1: Provoziert - Sperrfehler (Sperre: &2)` ).
+    add( en = `Demo Message - BAPI &1: Provoked - Update task MESSAGE A` de = `Demo-Nachricht - BAPI &1: Provoziert - Verbuchung MESSAGE A` ).
+    add( en = `Demo Message - BAPI &1: Provoked - Update task MESSAGE X` de = `Demo-Nachricht - BAPI &1: Provoziert - Verbuchung MESSAGE X` ).
+    add( en = `&1: Demo Message - Job: Update task failed` de = `&1: Demo-Nachricht - Job: Verbuchung fehlgeschlagen` ).
+    add( en = `&1: Demo Message - Job: Processed completely` de = `&1: Demo-Nachricht - Job: Vollständig verarbeitet` ).
+    add( en = `&1: Demo Message - Job: Processing started` de = `&1: Demo-Nachricht - Job: Verarbeitung gestartet` ).
     " identical in German - listed so that the run fills them
     add( en = `BAPI A: COMMIT WORK` de = `BAPI A: COMMIT WORK` ).
     add( en = `BAPI A: MESSAGE E` de = `BAPI A: MESSAGE E` ).
@@ -144,7 +144,7 @@
     add( en = `Start Process` de = `Prozess starten` ).
     add( en = `Resume Process` de = `Prozess fortsetzen` ).
     add( en = `Processing (ABAP-PRC)` de = `Verarbeitung (ABAP-PRC)` ).
-    add( en = `Latest Message (PRC)` de = `Letzte Meldung (PRC)` ).
+    add( en = `Latest Message (PRC)` de = `Letzte Nachricht (PRC)` ).
     add( en = `Process State (PRC)` de = `Prozesszustand (PRC)` ).
     add( en = `Amount` de = `Betrag` ).
     add( en = `Currency` de = `Währung` ).
@@ -167,11 +167,11 @@
     add( en = `ABAP-PRC Demo: BAPIs in application jobs - ABAP Cloud` de = `ABAP-PRC Demo: BAPIs in Anwendungsjobs - ABAP Cloud` ).
     add( en = `ABAP-PRC Demo: BAPIs in RAP` de = `ABAP-PRC Demo: BAPIs in RAP` ).
     add( en = `ABAP-PRC Demo: BAPIs in RAP - ABAP Cloud` de = `ABAP-PRC Demo: BAPIs in RAP - ABAP Cloud` ).
-    add( en = `BAPI & Jobs: BAPIs, tables, messages, helpers` de = `BAPI & Jobs: BAPIs, Tabellen, Meldungen, Hilfsklassen` ).
+    add( en = `BAPI & Jobs: BAPIs, tables, messages, helpers` de = `BAPI & Jobs: BAPIs, Tabellen, Nachrichten, Hilfsklassen` ).
     add( en = `ABAP-PRC Demo: BAPI & Jobs - job without PRC` de = `ABAP-PRC Demo: BAPI & Jobs - Job ohne PRC` ).
     add( en = `ABAP-PRC Demo: BAPI & Jobs - job with ABAP-PRC` de = `ABAP-PRC Demo: BAPI & Jobs - Job mit ABAP-PRC` ).
     add( en = `ABAP-PRC Demo: BAPI & RAP 1 - Action calls BAPI` de = `ABAP-PRC Demo: BAPI & RAP 1 - Aktion ruft BAPI` ).
-    add( en = `BAPI & RAP: BAPIs, tables, messages, helpers` de = `BAPI & RAP: BAPIs, Tabellen, Meldungen, Hilfsklassen` ).
+    add( en = `BAPI & RAP: BAPIs, tables, messages, helpers` de = `BAPI & RAP: BAPIs, Tabellen, Nachrichten, Hilfsklassen` ).
     add( en = `BAPI & RAP 2: BAPI as persistence (unmanaged save)` de = `BAPI & RAP 2: BAPI als Persistenz (Unmanaged Save)` ).
     add( en = `ABAP-PRC Demo: BAPI & RAP 4 - Post-processing with ABAP-PRC` de = `ABAP-PRC Demo: BAPI & RAP 4 - Folgeverarbeitung mit ABAP-PRC` ).
     add( en = `BAPI & RAP 3: Post-processing in the same LUW` de = `BAPI & RAP 3: Folgebeleg in derselben LUW` ).
@@ -226,8 +226,8 @@
     add( en = `Equipment creation not successful.` de = `Anlegen des Equipments nicht erfolgreich.` ).
     add( en = `Equipment requires no installation.` de = `Equipment erfordert keinen Einbau.` ).
     add( en = `Equipment requires installation.` de = `Equipment erfordert Einbau.` ).
-    add( en = `BAPI and Jobs: Messages` de = `BAPI und Jobs: Meldungen` ).
-    add( en = `BAPI and RAP: Messages` de = `BAPI und RAP: Meldungen` ).
+    add( en = `BAPI and Jobs: Messages` de = `BAPI und Jobs: Nachrichten` ).
+    add( en = `BAPI and RAP: Messages` de = `BAPI und RAP: Nachrichten` ).
     add( en = `Item &1: product is missing` de = `Position &1: Produkt fehlt` ).
     add( en = `Item &1: quantity must be greater than zero` de = `Position &1: Menge muss größer als null sein` ).
     add( en = `Item &1: discount of &2 % exceeds the maximum of 50 %` de = `Position &1: Rabatt von &2 % übersteigt das Maximum von 50 %` ).
