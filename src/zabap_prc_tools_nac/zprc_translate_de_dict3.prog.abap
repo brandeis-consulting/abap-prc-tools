@@ -149,6 +149,7 @@
     add( en = `Amount` de = `Betrag` ).
     add( en = `Currency` de = `Währung` ).
     add( en = `Last Changed At` de = `Zuletzt geändert am` ).
+    add( en = `Last Changed By` de = `Zuletzt geändert von` ).
     add( en = `Identifier` de = `Kennung` ).
     add( en = `Category` de = `Kategorie` ).
     add( en = `Copy by Reference` de = `Kopieren mit Vorlage` ).
