@@ -3,7 +3,8 @@
 "! Classrun (F9), no parameters: deletes all processed objects of the test and demo
 "! processes in every state - steps and messages included -, the runs of the test and
 "! demo applications with their parameters, and the run notifications of these runs or
-"! of runs that no longer exist. Other processes are never touched.
+"! of runs that no longer exist. A run that contains an object of a test or demo process
+"! is deleted with all its objects, also those of other processes.
 "!
 "! Takes the lock of the PRC test runs: it does not run while tests are running.
 CLASS zcl_prc_delete_test_demo_data DEFINITION
