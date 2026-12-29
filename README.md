@@ -8,17 +8,23 @@ not call it.
 
 | Tool | Purpose |
 | --- | --- |
-| `ZCL_PRC_DELETE_TEST_DEMO_DATA` (classrun, F9 in ADT, no parameters) | deletes the processed objects of the test and demo processes, the runs of the test and demo applications and their run mails; takes the test lock |
+| `ZCL_PRC_DELETE_TEST_DEMO_DATA` (classrun, F9 in ADT, no parameters) | deletes the processed objects of all processes whose name starts with `TEST_`, `DEMO_` or `PRC_TEST_`, the runs of the test and demo applications and their run mails, without asking. **A run that contains such an object is deleted with all its objects**, also those of other processes. Also deleted: the process `SRV_CTR_ADJ_RUN` and the run mail objects of runs that no longer exist. It deletes nothing while the tests of ABAP-PRC run |
 | `ZPRC_TRANSLATE_DE` (report, `ZABAP_PRC_TOOLS_NAC`) | writes German texts for user-visible texts of ABAP-PRC from a dictionary (includes `ZPRC_TRANSLATE_DE_DICT<n>`); result in table `ZPRC_TRL_RESULT` |
+
+The table `ZPRC_GIT_FINDING` has no function; ignore it.
 
 ## German texts
 
-Use it when German texts are missing after an installation, e.g. on S/4HANA 2023:
+For developers of ABAP-PRC: the report creates the German texts of new or changed English texts, which then go into the
+repositories. An installation does not need it: the German texts come with the pull, see [Installation – Known
+issues](https://github.com/brandeis-consulting/abap-prc/blob/main/docs/installation.md#known-issues).
 
-1. `ZPRC_TRANSLATE_DE` with the defaults (`S_ROOT` = `ZABAP_PROCESSING_CENTER_ALL` – change it if your root package has another name; all object types) as a test run.
+1. Run `ZPRC_TRANSLATE_DE` with `P_TEST` checked. Change `S_ROOT` if your root package is not
+   `ZABAP_PROCESSING_CENTER_ALL`.
 2. Check `ZPRC_TRL_RESULT`: `TRANSLATED` / `SIMULATED`, `CHANGED`, `SAME`, `EXISTS`, `NO_ENTRY`, `TOO_LONG`.
    Expected as `SKIPPED`: service groups, KTDs and check variants.
-3. Real run. Changed English texts: with *Overwrite* – it replaces only German texts that have a dictionary entry.
+3. Run it again without `P_TEST`. Changed English texts: with *Overwrite* – it replaces only German texts that
+   have a dictionary entry.
 
 The report can run without display (`P_NODISP`), e.g. via `SUBMIT`.
 
