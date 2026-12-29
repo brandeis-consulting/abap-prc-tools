@@ -120,6 +120,9 @@
     add( en = `Created By` de = `Angelegt von` ).
     add( en = `Process From` de = `Verarbeiten ab` ).
     add( en = `Processed Object UUID` de = `UUID des verarbeiteten Objekts` ).
+    add( en = `Processing UUID` de = `UUID der Verarbeitung` ).
+    add( en = `Run UUID` de = `UUID des Laufs` ).
+    add( en = `Service Contract UUID` de = `UUID des Servicevertrags` ).
     add( en = `Factory Class Name` de = `Name der Factory-Klasse` ).
     add( en = `Mail Address for error reporting` de = `Mail-Adresse für Fehlernachrichten` ).
     add( en = `Queue ID` de = `Queue-ID` ).
